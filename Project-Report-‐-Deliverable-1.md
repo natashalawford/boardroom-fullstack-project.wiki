@@ -64,6 +64,14 @@ The main area that included design decisions for our team was the domain model. 
 ## Requirements and Use Case Diagrams
 
 _Requirements_
+_Requirements_
+1. Create Account - Gracie
+2. Create Event - Alison
+3. View All Games - Janelle 
+4. Register for an Event - Natasha
+5. Send Borrow Request - Nathan
+6. Update Profile - Malak
+7. Update Board Game Collection - Jason
 
 _Use Case Diagrams_
 ![Game and borrow request management](https://github.com/user-attachments/assets/4feafe63-3e66-4837-aa3f-ff687dde11c1)

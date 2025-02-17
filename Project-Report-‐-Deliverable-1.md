@@ -160,6 +160,33 @@ The main area that included design decisions for our team was the domain model. 
   - **3.1a.2 / 3.3ia.2** The system prompts the user to correct errors.  
   - **3.1a.3 / 3.3ia.3** The user corrects and resubmits.  
 
+#### **3. Send Borrow Request - Nathan**  
+**Name**: Send Borrow Request  
+**Description**: The user requests to borrow a board game belonging to one or many game owner(s) for specified start and end dates.  
+**Objective**: Enable the user to indicate their desire to borrow a board game from one or many game owner(s) for a requested time period.  
+**Actors**: The user, the game owner(s).  
+**Pre-condition**: The user must be logged into their account.  
+**Post-condition**: The user has successfully requested to borrow a board game from one or many game owner(s) for specified start and end dates.  
+
+##### **Main Scenario**:  
+1. Call use case **Consult the List of Games Available in the System**.  
+2. The user selects one of the available board games.  
+3. The user clicks the button **“Request to Borrow”**.  
+4. The user enters the desired dates for which they will borrow the board game.  
+5. The user clicks on the **Submit** button.  
+6. The system notifies the game owner(s) of the request.  
+7. The system opens a new page to confirm the request information.  
+
+##### **Alternative Scenarios**:  
+- **4a.** The user cancels the request.  
+  - **4a.1** The user decides not to proceed and clicks **"Cancel."**  
+  - **4a.2** The system unselects the board game.  
+  - **4a.3** The use case continues at step **1**.  
+- **5a.** The dates are incorrect.  
+  - **5a.1** The system displays a warning, and the use case continues at step **4**.  
+- **5b.** The dates selected are unavailable for all copies of the board game.  
+  - **5b.1** The system displays a warning, and the use case ends in failure.  
+
 ---
 
 ### **Event-Based**  

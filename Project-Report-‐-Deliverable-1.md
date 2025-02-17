@@ -1,10 +1,53 @@
-## Project Report - Deliverable 1
+# Project Report - Deliverable 1
 
-### Meeting Minutes
+## Meeting Minutes
 
-### Key Design Decisions
+### Meeting 1 – Jan 20th, 7 PM 
+* Team Contract: Respond to messages within 24 hours and react to messages on Discord.
+* Deliverable 0.5 Due Date: Monday, Jan 27th.
+**Tasks:**
+* Janelle: Ask questions in class and add them to the Google Doc.
+* Nathan & Malak: Take notes from class discussion.
+** Workflow:**
+* Split up work after class tomorrow.
+* Check-in on Discord Friday/Saturday with progress.
+* Meet next Monday (Jan 27th) to compile work and submit.
+
+### Meeting 2 - Jan 21st, 8:45 PM
+ **Requirements:**
+* 5 people draft 5 requirements each (total 15: 12 functional, 3 non-functional).
+* One person volunteers for non-functional requirements.
+
+* Meet Saturday to finalize requirements and select use cases.
+* Use Case Diagrams: 2 people (1 each) to complete diagrams by Monday.
+* Use Case Scenarios: Each member creates one scenario for the Monday meeting.
+* Final Review: Meet Monday to finalize submission.
+* Submission Day: Ask last-minute questions on Tuesday and submit.
+
+### Meeting 3 – Feb 3rd, 5:30 PM
+* Next Meeting: Sunday, Feb 9th at 9:30 AM: Team sync.
+* Friday: Review progress, finalize report, and complete README.
+**Project Management:**
+* Create issues for tasks and make branches from them.
+* Establish team conventions and workflows.
+**Work Distribution:**
+* Part 1 (First few days): 3 people work on the domain model, meet Sunday to sync.
+* Part 2 (Next few days): 2 people work on the persistence layer, meet Tuesday evening.
+* Part 3 (Final days): 2 people work on the test suite and build layer, meet Thursday evening.
+**Deadlines:**
+* Soft Deadline: Friday (Review and write report/README).
+* Use Case Tasks: Complete by Monday.
+* Ask Questions: During class Tuesday.
+* Final Team Meeting: Tuesday or Wednesday night.
+
+### Meeting 4 (Domain Model Sync) - Feb 9th, 9:30 AM
+We discussed the domain model (the associations, classes, design decisions, etc.)
+Question: should GameOwner be its own separate class or not (should we use Player Role pattern)? Ask on ed
+Next steps: Persistence layer to be finished by Wed, testing to be finished by Fri
+
+## Key Design Decisions
 
 
 
-### Domain Model
+## Domain Model
 ![BoardroomUML](https://github.com/user-attachments/assets/21f86066-53e7-4c51-8ba2-276ac06ae425)

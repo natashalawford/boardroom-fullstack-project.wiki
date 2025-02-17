@@ -107,6 +107,18 @@ The main area that included design decisions for our team was the domain model. 
 
 ## Use Cases
 
+### Use Case Diagrams
+
+**Game and Borrow Request Management**
+<p align="center">
+<img src="https://github.com/user-attachments/assets/4feafe63-3e66-4837-aa3f-ff687dde11c1" alt="Domain Model" width="70%">
+</p>
+
+**Event and Account Profile Management**
+<p align="center">
+<img src="https://github.com/user-attachments/assets/4b530a23-4855-434e-b950-0f46d676980e" alt="Domain Model" width="70%">
+</p>
+
 ### **Game-Based**  
 
 #### **1. View All Games - Janelle**  
@@ -117,12 +129,12 @@ The main area that included design decisions for our team was the domain model. 
 **Pre-condition**: The user is logged into the system.  
 **Post-condition**: New page with a list of all available games, with each game linking to a specific “About page” for the game.  
 
-##### **Main Scenario**:  
+**Main Scenario**:  
 1. The user clicks the button **“View All Games”**.  
 2. The system displays a list of available games.  
 3. The user can optionally choose to click into each game for a specific “About page” that includes a description and any reviews.  
 
-##### **Alternative Scenarios**:  
+**Alternative Scenarios**:  
 - **1a.** There are no games in the system.  
   - **1a.1** The system displays a message informing the user that no games are currently available.  
 - **1b.** A game does not have any reviews.  
@@ -285,20 +297,6 @@ The main area that included design decisions for our team was the domain model. 
 - **5a.** User cancels update.  
 - **6a.** Invalid input detected.  
 
-
---- 
-
-### Use Case Diagrams
-
-**Game and Borrow Request Management**
-<p align="center">
-<img src="https://github.com/user-attachments/assets/4feafe63-3e66-4837-aa3f-ff687dde11c1" alt="Domain Model" width="70%">
-</p>
-
-**Event and Account Profile Management**
-<p align="center">
-<img src="https://github.com/user-attachments/assets/4b530a23-4855-434e-b950-0f46d676980e" alt="Domain Model" width="70%">
-</p>
 
 ## Domain Model
 <p align="center">

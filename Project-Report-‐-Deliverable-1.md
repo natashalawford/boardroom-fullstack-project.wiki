@@ -123,81 +123,83 @@ The main area that included design decisions for our team was the domain model. 
 
 ### **1. View All Games - Janelle**  
 **Name**: Consult the List of Games Available in the System  
-**Description**: System retrieves the list of all the games currently available in the system owned by Game Owners.  
-**Objective**: Obtain a page with a list of games.  
-**Actors**: A user.  
-**Pre-condition**: The user is logged into the system.  
-**Post-condition**: New page with a list of all available games, with each game linking to a specific “About page” for the game.  
+**Description**: System retrieves the list of all the games currently available in the system owned by Game Owners  
+**Objective**: Obtain a page with a list of games  
+**Actors**: A user  
+**Pre-condition**: The user is logged into the system  
+**Post-condition**: New page with a list of all the available games, with each game linking to a specific “About page” for the game  
 
 **Main Scenario**:  
-1. The user clicks the button **“View All Games”**.  
-2. The system displays a list of available games.  
-3. The user can optionally choose to click into each game for a specific “About page” that includes a description and any reviews.  
+1. The user clicks the button “view all games”  
+2. The system displays a list of available games  
+3. The user can optionally choose to click into each game for a specific “About page” for the game that includes a description of the game and any reviews  
 
 **Alternative Scenarios**:  
-- **1a.** There are no games in the system.  
-  - **1a.1** The system displays a message informing the user that no games are currently available.  
-- **1b.** A game does not have any reviews.  
-  - **1b.1** The system displays a message stating that there are no reviews for the game yet.  
-- **1c.** The game owner deletes a board game, and they own the only copy in the system.  
-  - **1c.1** When the user refreshes the list, the deleted game no longer appears.  
-- **1d.** The user clicks a deleted board game before the system refreshes the list.  
-  - **1d.1** The system informs the user that the game is no longer available.  
-  - **1d.2** The system provides a button to return to the home page.  
+- **1a**. There are no games in the system  
+  - **1a.1** The system displays a message that informs the user that there are no games currently available in the system.  
+- **1b**. A game does not have any reviews  
+  - **1b.1** The system displays a message that informs the user that there are no reviews for the game yet.  
+- **1c**. The game owner deletes a board game, and they own the only copy of the game in the system  
+  - **1c.1** When the user clicks the “refresh” button for the list of board games, the deleted game no longer appears in the list.  
+- **1d**. The user clicks a deleted board game to read its about page before the system has refreshed the list  
+  - **1d.1** The system displays a message that informs the user that the game is no longer available.  
+  - **1d.2** The system displays a button to return to the home page.
 
 ### **2. Update Board Game Collection - Jason**  
 **Name**: Update Board Game Collection  
-**Description**: Steps for a game owner to update their board game collection.  
-**Objective**: Keep board game collection information up to date.  
+**Description**: Steps for game owner (user) to update their board game collection.  
+**Objective**: Keep board game collection information up-to-date.  
 **Actors**: User (game owner).  
-**Pre-condition**: The user must be a game owner with an existing board game collection.  
-**Post-condition**: The user’s board game collection is correctly updated.  
+**Pre-condition**: The user must be a game owner with a pre-existing board game collection.  
+**Post-condition**: The user’s board game collection information is correctly updated according to input data.  
 
 **Main Scenario**:  
 1. The user navigates to their board game collection page.  
-2. The user clicks **"Edit Board Game Collection"**.  
-3. An update view appears, allowing the user to:  
-   - **3.1** Click on a board game to edit its information, then save changes.  
-   - **3.2** Click an **‘X’** to delete a board game.  
-   - **3.3** Click the **‘+’** button to add a new board game (calls "Add Board Game" use case).  
-4. The user saves changes.  
-5. The system updates the database and displays a confirmation message.  
+2. The user clicks the **edit board game collection** button.  
+3. An update view shows, allowing the user to edit individual board games, delete them, or add a new one:  
+   - **3.1** The user can click on a board game to edit its information, then press the save button to save the changes.  
+   - **3.2** The user can click on an ‘x’ in the corner of the board game icon to delete it from its collection.  
+   - **3.3** The user can click on the ‘+’ button to add a new board game  
+     - **3.3i** Call the **‘add board game’** use case.  
+4. After changes are made, the user will click **save** to save all their changes.  
+5. The system will update the information in the database and on the page.  
+6. The system displays a confirmation message.  
 
 **Alternative Scenarios**:  
-- **1a.** The user has no board games in their collection.  
-  - **1a.1** The user will only be able to add a board game.  
-- **3a.** The user cancels the update.  
-- **3.1a / 3.3ia.** Invalid information is entered.  
-  - **3.1a.1 / 3.3ia.1** The system detects invalid input.  
-  - **3.1a.2 / 3.3ia.2** The system prompts the user to correct errors.  
-  - **3.1a.3 / 3.3ia.3** The user corrects and resubmits.  
+- **1a**: The user has no board games in their collection  
+  - **1a.1**: The user will only be able to add a board game (and there will be no edit board game collection button until they add one).  
+- **3a**: The user decides to cancel the update.  
+- **3.1a/3.3ia**: The user inputs invalid information while updating/adding a board game  
+  - **3.1a.1 or 3.3ia.1**: The system detects invalid or missing information.  
+  - **3.1a.2 or 3.3ia.2**: The system displays an error message prompting the user to correct these errors.  
+  - **3.1a.3 or 3.3ia.3**: The user corrects the information and resubmits the form.
 
 ### **3. Send Borrow Request - Nathan**  
-**Name**: Send Borrow Request  
+**Name**: Send borrow request  
 **Description**: The user requests to borrow a board game belonging to one or many game owner(s) for specified start and end dates.  
-**Objective**: Enable the user to indicate their desire to borrow a board game from one or many game owner(s) for a requested time period.  
-**Actors**: The user, the game owner(s).  
-**Pre-condition**: The user must be logged into their account.  
-**Post-condition**: The user has successfully requested to borrow a board game from one or many game owner(s) for specified start and end dates.  
+**Objective**: Enable the user to indicate their desire to borrow a board game to one or many game owner(s) for a requested time period.  
+**Actors**: The user, the game owner(s)  
+**Pre-condition**: The user must be logged into their account  
+**Post-condition**: The user has successfully requested to borrow a board game from one or many game owner(s) for specified start and end dates  
 
 **Main Scenario**:  
-1. Call use case **Consult the List of Games Available in the System**.  
-2. The user selects one of the available board games.  
-3. The user clicks the button **“Request to Borrow”**.  
-4. The user enters the desired dates for which they will borrow the board game.  
-5. The user clicks on the **Submit** button.  
-6. The system notifies the game owner(s) of the request.  
-7. The system opens a new page to confirm the request information.  
+1. Call use case "Consult the List of Games Available in the System"  
+2. The user selects one of the available board games  
+3. The user clicks the button "Request to Borrow"  
+4. The user enters the desired dates for which they will borrow the board game  
+5. The user clicks on the submit button  
+6. The system notifies the game owner(s) of the request  
+7. The system opens a new page to confirm the request information  
 
 **Alternative Scenarios**:  
-- **4a.** The user cancels the request.  
-  - **4a.1** The user decides not to proceed and clicks **"Cancel."**  
+- **4a**. The user cancels the request  
+  - **4a.1** The user decides not to proceed and clicks "Cancel."  
   - **4a.2** The system unselects the board game.  
-  - **4a.3** The use case continues at step **1**.  
-- **5a.** The dates are incorrect.  
-  - **5a.1** The system displays a warning, and the use case continues at step **4**.  
-- **5b.** The dates selected are unavailable for all copies of the board game.  
-  - **5b.1** The system displays a warning, and the use case ends in failure.  
+  - **4a.3** The use case continues at step 1.  
+- **5a**. The dates are incorrect  
+  - **5a.1** The system displays a warning and the use case continues at step 4.  
+- **5b**. The dates selected are unavailable for all copies of the board game  
+  - **5b.1** The system displays a warning and the use case ends in failure.
 
 ---
 
@@ -207,52 +209,61 @@ The main area that included design decisions for our team was the domain model. 
 **Name**: Create an Event  
 **Description**: The user creates a new event for a board game.  
 **Objective**: Enable users to organize board game events.  
-**Actors**: A user.  
-**Pre-condition**: The user is logged into the system.  
-**Post-condition**: The event is created and displayed in the event list.  
+**Actors**: A user  
+**Pre-condition**: The user is logged into the system  
+**Post-condition**: The event is created and displayed on the event list for other users to view and register.  
 
 **Main Scenario**:  
-1. The user enters event details.  
-2. The user submits the form.  
-3. The system validates input and confirms the event creation.  
-4. The system notifies the user with a confirmation message.  
+1. The user enters a name and specifies details for the event.  
+2. The user submits the form to create the event.  
+3. The system validates the input details and confirms that the request was created.  
+4. The system notifies the user with a confirmation message of the creation of the event.  
 
 **Alternative Scenarios**:  
-- **1a.** Invalid date entered.  
-  - **1a.1** The system prompts the user to correct the error.  
-- **1b.** Blank field submission.  
-  - **1b.1** The system prompts the user to enter required values.  
-- **2a.** The user cancels event creation.  
-  - **2a.1** The system discards the input and returns to the previous screen.  
+- **1a**. User submits an invalid date  
+  - **1a.1** The system prompts the user to correct the error and the use case continues at step 1.  
+- **1b**. User submits a blank field  
+  - **1b.1** The system prompts the user to enter values to required fields and the use case continues at step 1.  
+- **2a**. User cancels event creation  
+  - **2a.1** The system discards the input and returns to the previous screen.
+
 
 ### **5. Register for an Event - Natasha**  
 **Name**: Register for an Event  
-**Description**: The user registers for a board game event.  
-**Objective**: Enable users to register for events.  
-**Actors**: A User, An Event Host.  
+**Description**: The user registers for an event in the board game management system.  
+**Objective**: Enable the user to successfully register for an event and receive confirmation of their registration.  
+**Actors**: A User, An Event Host  
 **Pre-condition**:  
-- The user must be logged in.  
-- The event must have available slots.  
+- The user must be logged into their account  
+- The event must have available slots for registration  
+
 **Post-condition**:  
-- The user is successfully registered.  
-- The system updates the event’s participant list.  
+- The user is successfully registered for the event  
+- The system updates the list of participants for the event  
+- The user receives confirmation of their registration  
 
 **Main Scenario**:  
-1. The user navigates to the **“Events”** section.  
-2. The system displays available events.  
-3. The user selects an event.  
-4. The system checks availability.  
-5. The user submits their registration.  
-6. The system registers the user and sends a confirmation.  
-7. The system notifies the event host.  
+1. The user navigates to the “Events” section of the board game management system.  
+2. The system displays a list of available events with details including date, time, location, board game, and remaining participant slots.  
+3. The user selects an event they want to register for.  
+4. The system checks if the event has available slots.  
+5. The user submits their intent to register.  
+6. The system registers the user for the event and updates the list of participants.  
+7. The system sends a confirmation notification to the user.  
+8. The system notifies the event host that a new participant has registered.  
 
 **Alternative Scenarios**:  
-- **3a.** Event is full.  
-  - **3a.1** The system informs the user.  
-- **4a.** User attempts to register for an overlapping event.  
-  - **4a.1** The system warns the user and asks for confirmation to unregister from the previous event.  
-- **5a.** User cancels registration.  
-  - **5a.1** The system exits without changes.  
+- **3a**. The Event is Full  
+  - **3a.1** The system displays an error message informing the user that the event is full.  
+  - **3a.2** The system does not continue with registration.  
+- **4a**. The User Attempts to Register for an Overlapping Event  
+  - **4a.1** The system displays a timing conflict notification.  
+  - **4a.2** The system prompts the user to confirm whether to unregister from the previously registered conflicting event.  
+  - **4a.3** If the user confirms, they are unregistered from the old event, and registration proceeds for the new event.  
+  - **4a.4** If the user cancels, the registration is not completed.  
+- **5a**. The User Cancels Registration  
+  - **5a.1** The user clicks on the “Cancel” button instead of confirming.  
+  - **5a.2** The system exits the registration process without making any changes to the event or the user’s participation history and registered events.  
 
 ---
 
@@ -260,42 +271,60 @@ The main area that included design decisions for our team was the domain model. 
 
 ### **6. Create Account - Gracie**  
 **Name**: Create an Account  
-**Description**: The user creates an account.  
-**Objective**: Enable users to participate in the system.  
-**Actors**: A User.  
-**Pre-condition**: The user opens the application.  
-**Post-condition**: The account is created, and the user can log in.  
+**Description**: The user creates an account to access the board game management system.  
+**Objective**: Enable the user to participate and engage with the board game management system.  
+**Actors**: A User  
+**Pre-condition**: The user opened the application.  
+**Post-condition**: The account is created, and the user can now interact in the system and log in or out.  
 
 **Main Scenario**:  
-1. The user enters their email and password.  
-2. The user submits the form.  
-3. The system validates and creates the account.  
-4. The system sends a confirmation.  
+1. The user enters their email and desired password.  
+2. The user submits the form to create an account.  
+3. The system validates the input and confirms that the account was created.  
+4. The system notifies the user with a confirmation message of the creation of the account, leaving the user logged in.  
 
 **Alternative Scenarios**:  
-- **1a.** Invalid email or password.  
-- **2a.** User cancels account creation.  
-- **2b.** User already has an account.  
+- **1a**. User submits an invalid email address  
+  - **1a.1** The system prompts the user to correct the error and the use case continues at step 1.  
+- **1b**. User submits an invalid password  
+  - **1b.1** The system prompts the user to correct the error and the use case continues at step 1.  
+- **1c**. User submits one or more blank fields  
+  - **1c.1** The system prompts the user to enter values into the required fields and the use case continues at step 1.  
+- **2a**. User cancels account creation  
+  - **2a.1** The system discards the input and returns to the previous screen.  
+- **2b**. User already has an account  
+  - **2b.1** The system displays a message indicating that the user has an existing account and prompts them to the login page.  
 
-### **7. Update Profile - Malak**  
-**Name**: Update Profile  
-**Description**: Users update profile details.  
-**Objective**: Allow users to modify profile details.  
-**Actors**: A user.  
-**Pre-condition**: The user is logged in.  
-**Post-condition**: The profile is updated.  
+### **7. Update profile - Malak**  
+**Name**: Update profile  
+**Description**: Steps for a user to update their profile information, such as their name, account type, and list of owned board games (for Game Owners).  
+**Objective**: Allow users to modify their profile details to keep their information up to date.  
+**Actors**: A user (Player or Game Owner).  
+**Pre-condition**: The user must be logged in and must have an existing account.  
+**Post-condition**: The user's profile information is updated and saved in the system. The changes are reflected on the user's profile page.  
 
-**Main Scenario**:  
-1. The user navigates to the profile page.  
-2. Clicks **"Edit Profile"**.  
-3. Updates their details.  
-4. Clicks **"Save Changes"**.  
-5. The system validates input and updates the profile.  
+**Main Scenario** (Success Path):  
+1. The user navigates to their profile page.  
+2. The user clicks the **"Edit Profile"** button.  
+3. The system displays editable fields for profile details (e.g., name, account type, owned board games for Game Owners).  
+4. The user modifies their information.  
+5. The user clicks the **"Save Changes"** button.  
+6. The system validates the input and displays a confirmation message.  
+7. The system displays the updated profile information on the user's profile page.  
 
 **Alternative Scenarios**:  
-- **4a.** No changes detected.  
-- **5a.** User cancels update.  
-- **6a.** Invalid input detected.  
+- **4a.** The user attempts to save unchanged information  
+  - **4a.1.** The user does not modify any fields.  
+  - **4a.2.** The user clicks the **“Save Changes”** button.  
+  - **4a.3.** The system detects that no changes were made and displays a message: "No updates detected."  
+  - **4a.4.** The use case continues at step 1 without making any modifications.  
+- **5a.** The user cancels the update  
+  - **5a.1.** The user decides not to proceed and clicks **"Cancel."**  
+  - **5a.2.** The system discards changes and returns to the profile page.  
+- **6a.** Invalid input detected  
+  - **6a.1.** The system detects invalid or missing information (e.g., empty name field).  
+  - **6a.2.** The system displays an error message prompting the user to correct the input.  
+  - **6a.3.** The use case continues at step 4. 
 
 
 ## Domain Model

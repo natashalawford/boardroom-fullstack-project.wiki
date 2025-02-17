@@ -116,13 +116,15 @@ The main area that included design decisions for our team was the domain model. 
 6. Update Profile - Malak
 7. Update Board Game Collection - Jason
 
+--- 
+
 ### Use Case Diagrams
 
 **Game and Borrow Request Management**
 <p align="center">
 <img src="https://github.com/user-attachments/assets/4feafe63-3e66-4837-aa3f-ff687dde11c1" alt="Domain Model" width="70%">
 </p>
----
+
 **Event and Account Profile Management**
 <p align="center">
 <img src="https://github.com/user-attachments/assets/4b530a23-4855-434e-b950-0f46d676980e" alt="Domain Model" width="70%">

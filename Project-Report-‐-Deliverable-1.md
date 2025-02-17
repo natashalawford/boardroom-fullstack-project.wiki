@@ -59,6 +59,13 @@ Use Github projects to help manage issues
 ## Key Design Decisions
 
 
+## Requirements and Use Case Diagrams
 
 ## Domain Model
 ![BoardroomUML](https://github.com/user-attachments/assets/21f86066-53e7-4c51-8ba2-276ac06ae425)
+Our final domain model was designed with clarity and simplicity in mind. 
+* The SpecificBoardGame class tracks each physical game set owned by a person for loaning purposes, while the Game class represents the game type (e.g., Monopoly). 
+* A description attribute is included in SpecificBoardGame to allow owners to add important details (e.g., “piece missing,” “special edition”). 
+* We included a Location class instead of using a string inside Event to accommodate multiple events at specific locations and to potentially enable location-based filtering. 
+* Additionally, we used a boolean to indicate whether a Person is a game owner, as this approach keeps the model concise while ensuring that game owners retain all player capabilities. 
+* Finally, we introduced enumeration classes to manage RequestStatus, which determines the state of each loan within BorrowRequest, and GameStatus, which tracks the availability of each SpecificBoardGame.

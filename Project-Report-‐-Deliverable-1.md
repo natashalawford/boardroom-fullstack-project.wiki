@@ -109,7 +109,7 @@ The main area that included design decisions for our team was the domain model. 
 
 ### **Game-Based**  
 
-####**1. View All Games - Janelle**  
+#### **1. View All Games - Janelle**  
 **Name**: Consult the List of Games Available in the System  
 **Description**: System retrieves the list of all the games currently available in the system owned by Game Owners.  
 **Objective**: Obtain a page with a list of games.  
@@ -186,8 +186,6 @@ The main area that included design decisions for our team was the domain model. 
 - **2a.** The user cancels event creation.  
   - **2a.1** The system discards the input and returns to the previous screen.  
 
----
-
 #### **5. Register for an Event - Natasha**  
 **Name**: Register for an Event  
 **Description**: The user registers for a board game event.  
@@ -239,8 +237,6 @@ The main area that included design decisions for our team was the domain model. 
 - **1a.** Invalid email or password.  
 - **2a.** User cancels account creation.  
 - **2b.** User already has an account.  
-
----
 
 #### **7. Update Profile - Malak**  
 **Name**: Update Profile  

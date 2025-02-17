@@ -82,7 +82,7 @@ _Use Case Diagrams_
 
 ## Domain Model
 <p align="center">
-<img src="https://github.com/user-attachments/assets/7a364765-b27d-49d1-b914-ce06eea2b4a6" alt="Domain Model" width="100%">
+<img src="https://github.com/user-attachments/assets/76a0b67e-23e8-4908-b8c9-b4447c790eaf" alt="Domain Model" width="100%">
 </p>
 
 Our final domain model was designed with clarity and simplicity in mind. 

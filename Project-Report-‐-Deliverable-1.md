@@ -63,7 +63,12 @@ The main area that included design decisions for our team was the domain model. 
 
 ## Requirements and Use Case Diagrams
 
+_Requirements_
+
 _Use Case Diagrams_
+![Game and borrow request management](https://github.com/user-attachments/assets/4feafe63-3e66-4837-aa3f-ff687dde11c1)
+![Event and account profile management](https://github.com/user-attachments/assets/fb9ac743-1a75-4ba9-9374-6cc979cb3201)
+
 
 ## Domain Model
 ![BoardroomUML](https://github.com/user-attachments/assets/7a364765-b27d-49d1-b914-ce06eea2b4a6)

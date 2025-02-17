@@ -73,12 +73,16 @@ _Use Cases by Teammate_
 7. Update Board Game Collection - Jason
 
 _Use Case Diagrams_
-![Game and borrow request management](https://github.com/user-attachments/assets/4feafe63-3e66-4837-aa3f-ff687dde11c1)
-![Event and account profile management](https://github.com/user-attachments/assets/4b530a23-4855-434e-b950-0f46d676980e)
+<p align="center">
+<img src="https://github.com/user-attachments/assets/4feafe63-3e66-4837-aa3f-ff687dde11c1" alt="Domain Model" width="70%">
+</p>
+<p align="center">
+<img src="https://github.com/user-attachments/assets/4b530a23-4855-434e-b950-0f46d676980e" alt="Domain Model" width="70%">
+</p>
 
 ## Domain Model
 <p align="center">
-<img src="https://github.com/user-attachments/assets/7a364765-b27d-49d1-b914-ce06eea2b4a6" alt="Domain Model" width="80%">
+<img src="https://github.com/user-attachments/assets/7a364765-b27d-49d1-b914-ce06eea2b4a6" alt="Domain Model" width="100%">
 </p>
 
 Our final domain model was designed with clarity and simplicity in mind. 

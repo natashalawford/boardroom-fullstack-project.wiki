@@ -77,7 +77,10 @@ _Use Case Diagrams_
 ![Event and account profile management](https://github.com/user-attachments/assets/4b530a23-4855-434e-b950-0f46d676980e)
 
 ## Domain Model
-![BoardroomUML](https://github.com/user-attachments/assets/7a364765-b27d-49d1-b914-ce06eea2b4a6)
+<p align="center">
+<img src="https://github.com/user-attachments/assets/7a364765-b27d-49d1-b914-ce06eea2b4a6" alt="Domain Model" width="80%">
+</p>
+
 Our final domain model was designed with clarity and simplicity in mind. 
 * The SpecificBoardGame class tracks each physical game set owned by a person for loaning purposes, while the Game class represents the game type (e.g., Monopoly). 
 * A description attribute is included in SpecificBoardGame to allow owners to add important details (e.g., “piece missing,” “special edition”). 

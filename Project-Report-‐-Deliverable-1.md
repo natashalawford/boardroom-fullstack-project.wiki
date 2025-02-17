@@ -1,60 +1,104 @@
 # Project Report - Deliverable 1
 
 ## Meeting Minutes
-Attendees (All Meetings): Janelle, Natasha, Nathan, Gracie, Allison, Jason, Malak  
 
-### Meeting 1 – Jan 20th, 7 PM 
-* Team Contract: Respond to messages within 24 hours and react to messages on Discord.
-* Deliverable 0.5 Due Date: Monday, Jan 27th.
-**Tasks:**
-* Janelle: Ask questions in class and add them to the Google Doc.
-* Nathan & Malak: Take notes from class discussion.
-** Workflow:**
-* Split up work after class tomorrow.
-* Check-in on Discord Friday/Saturday with progress.
-* Meet next Monday (Jan 27th) to compile work and submit.
+---
 
-### Meeting 2 - Jan 21st, 8:45 PM
- **Requirements:**
-* 5 people draft 5 requirements each (total 15: 12 functional, 3 non-functional).
-* One person volunteers for non-functional requirements.
+### Meeting 1 – Jan 20th, 7 PM – Team Kickoff & Deliverable 0.5 Planning  
+**Team Contract:**  
+- Respond to messages within 24 hours and react to messages on Discord.  
 
-* Meet Saturday to finalize requirements and select use cases.
-* Use Case Diagrams: 2 people (1 each) to complete diagrams by Monday.
-* Use Case Scenarios: Each member creates one scenario for the Monday meeting.
-* Final Review: Meet Monday to finalize submission.
-* Submission Day: Ask last-minute questions on Tuesday and submit.
+**Internal Team Deliverable 0.5 Due Date:** Jan 27th  
 
-### Meeting 3 – Feb 3rd, 5:30 PM
-* Next Meeting: Sunday, Feb 9th at 9:30 AM: Team sync.
-* Friday: Review progress, finalize report, and complete README.
-**Project Management:**
-* Create issues for tasks and make branches from them.
-* Establish team conventions and workflows.
-**Work Distribution:**
-* Part 1 (First few days): 3 people work on the domain model, meet Sunday to sync.
-* Part 2 (Next few days): 2 people work on the persistence layer, meet Tuesday evening.
-* Part 3 (Final days): 2 people work on the test suite and build layer, meet Thursday evening.
-**Deadlines:**
-* Soft Deadline: Friday (Review and write report/README).
-* Use Case Tasks: Complete by Monday.
-* Ask Questions: During class Tuesday.
-* Final Team Meeting: Tuesday or Wednesday night.
+**Tasks Assigned:**  
+- Janelle: Gather class questions.  
+- Nathan & Malak: Take class notes.  
 
-### Meeting 4 (Domain Model Sync) - Feb 9th, 9:30 AM
-We discussed the domain model (the associations, classes, design decisions, etc.)
-Question: should GameOwner be its own separate class or not (should we use Player Role pattern)? Ask on ed
-Next steps: Persistence layer to be finished by Wed, testing to be finished by Fri
+**Workflow:**  
+- Split work after class on Jan 21st.  
+- Discord check-ins on Friday/Saturday.  
+- Compile work for submission on Jan 27th.  
 
-### Meeting 5 (Domain Model Changes) - Feb 12th, 7:00 PM
-We discussed some possible changes to the domain model to improve its efficiency and accuracy regarding the application requirements from the client. These changes were presented to the team and upon everyone agreeing, they were put into effect to create a new domain model.
+---
 
-### Meeting 6 (Persistence Testing Work Session) -
-Feb 13th, 12:00pm (between Malak and Janelle)
-Create a github issue for each repository test
-Create a merge branch for testing - only submit a pull request for the merge branch when everything is tested
-Create sub-branches off the merge branch for each repository test
-Use Github projects to help manage issues
+### Meeting 2 – Jan 21st, 8:45 PM – Deliverable 0.5 Work Distribution  
+**Requirements:**  
+- 5 members draft a total of 15 requirements (12 functional, 3 non-functional).  
+
+**Tasks:**  
+- Use Case Diagrams: 2 members create diagrams by Monday.  
+- Use Case Scenarios: Each member drafts one.  
+- Final Review: Meet Monday to finalize.  
+- Submission: Ask last-minute questions on Tuesday and submit.  
+
+---
+
+### Meeting 3 – Jan 27th – Use Case Review & Final Submission Prep  
+**Attendees:** Janelle, Natasha, Nathan, Gracie, Jason, Malak  
+
+- Reviewed and refined use cases.  
+- Removed duplicates and clarified details.  
+- **Outcome:** Submission finalized.  
+
+---
+
+### Meeting 4 – Feb 3rd, 5:30 PM – Project Workflow & Task Assignments  
+**Attendees:** Janelle, Nathan, Gracie, Alison, Jason, Malak  
+
+**Next Meetings:**  
+- Sunday (sync), Friday (review report & README).  
+
+**Project Management:**  
+- Create issues, use branches, set conventions.  
+
+**Task Groups:**  
+- **Domain Model:** 3 members, sync Sunday.  
+- **Persistence Layer:** 2 members, meet Tuesday.  
+- **Test Suite:** 2 members, meet Thursday.  
+
+**Deadlines:**  
+- **Soft Deadline:** Friday  
+- **Final Review:** Early next week  
+
+---
+
+### Meeting 5 – Feb 9th, 9:30 AM – Domain Model Sync  
+- Discussed associations, classes, and design decisions.  
+- **Key Question:** Should GameOwner be a separate class (Player Role pattern)?  
+- **Next Steps:**  
+  - Complete persistence layer by Wednesday.  
+  - Finish testing by Friday.  
+
+---
+
+### Meeting 6 – Feb 12th, 7 PM – Domain Model Changes  
+**Attendees:** Janelle, Natasha, Nathan, Alison, Jason  
+
+- Discussed domain model improvements per client requirements.  
+- Proposed changes reviewed and approved by the team.  
+
+---
+
+### Meeting 7 – Feb 13th, 12:00 PM – Persistence Testing Work Session  
+**Attendees:** Janelle, Malak  
+
+**Actions:**  
+- Create GitHub issues for repository tests.  
+- Use a merge branch for testing; submit pull request after completion.  
+- Create sub-branches for individual repository tests.  
+- Use GitHub projects to manage issues.  
+
+---
+
+### Meeting 8 – Feb 16th, 9:00 PM – Project Management Finalization  
+**Attendees:** Janelle, Natasha, Nathan, Gracie, Alison, Jason, Malak  
+
+**Focus Areas:**  
+- Write final report.  
+- Set up project wiki and README.  
+- Clean up GitHub issues and branches.  
+
+**Outcome:** Project management aspects for Deliverable 1 finalized. 
 
 ## Key Design Decisions
 The main area that included design decisions for our team was the domain model. Here are the major design decisions made by the team:

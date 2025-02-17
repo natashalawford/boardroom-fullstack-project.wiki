@@ -1,6 +1,7 @@
 # Project Report - Deliverable 1
 
 ## Meeting Minutes
+Attendees (All Meetings): Janelle, Natasha, Nathan, Gracie, Allison, Jason, Malak  
 
 ### Meeting 1 – Jan 20th, 7 PM 
 * Team Contract: Respond to messages within 24 hours and react to messages on Discord.

@@ -107,7 +107,7 @@ The main area that included design decisions for our team was the domain model. 
 
 ## Use Cases
 
-_Use Cases by Teammate_
+**Use Cases by Teammate**
 1. Create Account - Gracie
 2. Create Event - Alison
 3. View All Games - Janelle 
@@ -116,7 +116,7 @@ _Use Cases by Teammate_
 6. Update Profile - Malak
 7. Update Board Game Collection - Jason
 
-_Use Case Diagrams_
+**Use Case Diagrams**
 <p align="center">
 <img src="https://github.com/user-attachments/assets/4feafe63-3e66-4837-aa3f-ff687dde11c1" alt="Domain Model" width="70%">
 </p>

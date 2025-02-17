@@ -63,6 +63,8 @@ The main area that included design decisions for our team was the domain model. 
 
 ## Requirements and Use Case Diagrams
 
+_Use Case Diagrams_
+
 ## Domain Model
 ![BoardroomUML](https://github.com/user-attachments/assets/7a364765-b27d-49d1-b914-ce06eea2b4a6)
 Our final domain model was designed with clarity and simplicity in mind. 

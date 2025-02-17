@@ -61,9 +61,9 @@ The main area that included design decisions for our team was the domain model. 
 - We decided to use the abstraction-occurrence pattern for BoardGames to avoid repeated information for each board game instance owned by a user.
 - At first our team opted for the player-role pattern to differentiate between players and game owners, but we later realized that this caused unnecessary complication in the model. Since a game owner has all functionalities of a player, we really only need to differentiate game owners so adding a simple boolean to a Player class is sufficient for all features of the application.
 
-## Requirements and Use Case Diagrams
+## Use Cases
 
-_Requirements_
+_Use Cases by Teammate_
 1. Create Account - Gracie
 2. Create Event - Alison
 3. View All Games - Janelle 

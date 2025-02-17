@@ -64,7 +64,6 @@ The main area that included design decisions for our team was the domain model. 
 ## Requirements and Use Case Diagrams
 
 _Requirements_
-_Requirements_
 1. Create Account - Gracie
 2. Create Event - Alison
 3. View All Games - Janelle 

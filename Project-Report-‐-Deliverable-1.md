@@ -121,7 +121,7 @@ The main area that included design decisions for our team was the domain model. 
 
 ### **Game-Based**  
 
-#### **1. View All Games - Janelle**  
+### **1. View All Games - Janelle**  
 **Name**: Consult the List of Games Available in the System  
 **Description**: System retrieves the list of all the games currently available in the system owned by Game Owners.  
 **Objective**: Obtain a page with a list of games.  
@@ -145,7 +145,7 @@ The main area that included design decisions for our team was the domain model. 
   - **1d.1** The system informs the user that the game is no longer available.  
   - **1d.2** The system provides a button to return to the home page.  
 
-#### **2. Update Board Game Collection - Jason**  
+### **2. Update Board Game Collection - Jason**  
 **Name**: Update Board Game Collection  
 **Description**: Steps for a game owner to update their board game collection.  
 **Objective**: Keep board game collection information up to date.  
@@ -153,7 +153,7 @@ The main area that included design decisions for our team was the domain model. 
 **Pre-condition**: The user must be a game owner with an existing board game collection.  
 **Post-condition**: The user’s board game collection is correctly updated.  
 
-##### **Main Scenario**:  
+**Main Scenario**:  
 1. The user navigates to their board game collection page.  
 2. The user clicks **"Edit Board Game Collection"**.  
 3. An update view appears, allowing the user to:  
@@ -163,7 +163,7 @@ The main area that included design decisions for our team was the domain model. 
 4. The user saves changes.  
 5. The system updates the database and displays a confirmation message.  
 
-##### **Alternative Scenarios**:  
+**Alternative Scenarios**:  
 - **1a.** The user has no board games in their collection.  
   - **1a.1** The user will only be able to add a board game.  
 - **3a.** The user cancels the update.  
@@ -172,7 +172,7 @@ The main area that included design decisions for our team was the domain model. 
   - **3.1a.2 / 3.3ia.2** The system prompts the user to correct errors.  
   - **3.1a.3 / 3.3ia.3** The user corrects and resubmits.  
 
-#### **3. Send Borrow Request - Nathan**  
+### **3. Send Borrow Request - Nathan**  
 **Name**: Send Borrow Request  
 **Description**: The user requests to borrow a board game belonging to one or many game owner(s) for specified start and end dates.  
 **Objective**: Enable the user to indicate their desire to borrow a board game from one or many game owner(s) for a requested time period.  
@@ -180,7 +180,7 @@ The main area that included design decisions for our team was the domain model. 
 **Pre-condition**: The user must be logged into their account.  
 **Post-condition**: The user has successfully requested to borrow a board game from one or many game owner(s) for specified start and end dates.  
 
-##### **Main Scenario**:  
+**Main Scenario**:  
 1. Call use case **Consult the List of Games Available in the System**.  
 2. The user selects one of the available board games.  
 3. The user clicks the button **“Request to Borrow”**.  
@@ -189,7 +189,7 @@ The main area that included design decisions for our team was the domain model. 
 6. The system notifies the game owner(s) of the request.  
 7. The system opens a new page to confirm the request information.  
 
-##### **Alternative Scenarios**:  
+**Alternative Scenarios**:  
 - **4a.** The user cancels the request.  
   - **4a.1** The user decides not to proceed and clicks **"Cancel."**  
   - **4a.2** The system unselects the board game.  
@@ -203,7 +203,7 @@ The main area that included design decisions for our team was the domain model. 
 
 ### **Event-Based**  
 
-#### **4. Create Event - Alison**  
+### **4. Create Event - Alison**  
 **Name**: Create an Event  
 **Description**: The user creates a new event for a board game.  
 **Objective**: Enable users to organize board game events.  
@@ -211,13 +211,13 @@ The main area that included design decisions for our team was the domain model. 
 **Pre-condition**: The user is logged into the system.  
 **Post-condition**: The event is created and displayed in the event list.  
 
-##### **Main Scenario**:  
+**Main Scenario**:  
 1. The user enters event details.  
 2. The user submits the form.  
 3. The system validates input and confirms the event creation.  
 4. The system notifies the user with a confirmation message.  
 
-##### **Alternative Scenarios**:  
+**Alternative Scenarios**:  
 - **1a.** Invalid date entered.  
   - **1a.1** The system prompts the user to correct the error.  
 - **1b.** Blank field submission.  
@@ -225,7 +225,7 @@ The main area that included design decisions for our team was the domain model. 
 - **2a.** The user cancels event creation.  
   - **2a.1** The system discards the input and returns to the previous screen.  
 
-#### **5. Register for an Event - Natasha**  
+### **5. Register for an Event - Natasha**  
 **Name**: Register for an Event  
 **Description**: The user registers for a board game event.  
 **Objective**: Enable users to register for events.  
@@ -237,7 +237,7 @@ The main area that included design decisions for our team was the domain model. 
 - The user is successfully registered.  
 - The system updates the event’s participant list.  
 
-##### **Main Scenario**:  
+**Main Scenario**:  
 1. The user navigates to the **“Events”** section.  
 2. The system displays available events.  
 3. The user selects an event.  
@@ -246,7 +246,7 @@ The main area that included design decisions for our team was the domain model. 
 6. The system registers the user and sends a confirmation.  
 7. The system notifies the event host.  
 
-##### **Alternative Scenarios**:  
+**Alternative Scenarios**:  
 - **3a.** Event is full.  
   - **3a.1** The system informs the user.  
 - **4a.** User attempts to register for an overlapping event.  
@@ -258,7 +258,7 @@ The main area that included design decisions for our team was the domain model. 
 
 ### **Profile-Based**  
 
-#### **6. Create Account - Gracie**  
+### **6. Create Account - Gracie**  
 **Name**: Create an Account  
 **Description**: The user creates an account.  
 **Objective**: Enable users to participate in the system.  
@@ -266,18 +266,18 @@ The main area that included design decisions for our team was the domain model. 
 **Pre-condition**: The user opens the application.  
 **Post-condition**: The account is created, and the user can log in.  
 
-##### **Main Scenario**:  
+**Main Scenario**:  
 1. The user enters their email and password.  
 2. The user submits the form.  
 3. The system validates and creates the account.  
 4. The system sends a confirmation.  
 
-##### **Alternative Scenarios**:  
+**Alternative Scenarios**:  
 - **1a.** Invalid email or password.  
 - **2a.** User cancels account creation.  
 - **2b.** User already has an account.  
 
-#### **7. Update Profile - Malak**  
+### **7. Update Profile - Malak**  
 **Name**: Update Profile  
 **Description**: Users update profile details.  
 **Objective**: Allow users to modify profile details.  
@@ -285,14 +285,14 @@ The main area that included design decisions for our team was the domain model. 
 **Pre-condition**: The user is logged in.  
 **Post-condition**: The profile is updated.  
 
-##### **Main Scenario**:  
+**Main Scenario**:  
 1. The user navigates to the profile page.  
 2. Clicks **"Edit Profile"**.  
 3. Updates their details.  
 4. Clicks **"Save Changes"**.  
 5. The system validates input and updates the profile.  
 
-##### **Alternative Scenarios**:  
+**Alternative Scenarios**:  
 - **4a.** No changes detected.  
 - **5a.** User cancels update.  
 - **6a.** Invalid input detected.  

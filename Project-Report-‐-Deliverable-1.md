@@ -67,7 +67,7 @@ _Requirements_
 
 _Use Case Diagrams_
 ![Game and borrow request management](https://github.com/user-attachments/assets/4feafe63-3e66-4837-aa3f-ff687dde11c1)
-![Event and account profile management]((https://github.com/user-attachments/assets/4b530a23-4855-434e-b950-0f46d676980e))
+![Event and account profile management](https://github.com/user-attachments/assets/4b530a23-4855-434e-b950-0f46d676980e)
 
 ## Domain Model
 ![BoardroomUML](https://github.com/user-attachments/assets/7a364765-b27d-49d1-b914-ce06eea2b4a6)

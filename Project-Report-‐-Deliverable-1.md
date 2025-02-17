@@ -45,7 +45,8 @@ We discussed the domain model (the associations, classes, design decisions, etc.
 Question: should GameOwner be its own separate class or not (should we use Player Role pattern)? Ask on ed
 Next steps: Persistence layer to be finished by Wed, testing to be finished by Fri
 
-### Meeting 5
+### Meeting 5 (Domain Model Changes) - Feb 12th, 7:00 PM
+We discussed some possible changes to the domain model to improve its efficiency and accuracy regarding the application requirements from the client. These changes were presented to the team and upon everyone agreeing, they were put into effect to create a new domain model.
 
 ### Meeting 6 (Persistence Testing Work Session) -
 Feb 13th, 12:00pm (between Malak and Janelle)

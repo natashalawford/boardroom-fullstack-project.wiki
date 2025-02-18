@@ -255,15 +255,15 @@ The main area that included design decisions for our team was the domain model. 
 **Alternative Scenarios**:  
 - **3a**. The Event is Full  
   - **3a.1** The system displays an error message informing the user that the event is full.  
-  - **3a.2** The system does not continue with registration.  
+  - **3a.2** The system does not continue with registration (Ends in failure).  
 - **4a**. The User Attempts to Register for an Overlapping Event  
   - **4a.1** The system displays a timing conflict notification.  
   - **4a.2** The system prompts the user to confirm whether to unregister from the previously registered conflicting event.  
-  - **4a.3** If the user confirms, they are unregistered from the old event, and registration proceeds for the new event.  
-  - **4a.4** If the user cancels, the registration is not completed.  
+  - **4a.3** If the user confirms, they are unregistered from the old event, and use case proceeds to step 5.  
+  - **4a.4** If the user cancels, the registration is not completed (Ends in failure).  
 - **5a**. The User Cancels Registration  
   - **5a.1** The user clicks on the “Cancel” button instead of confirming.  
-  - **5a.2** The system exits the registration process without making any changes to the event or the user’s participation history and registered events.  
+  - **5a.2** The system exits the registration process without making any changes to the event or the user’s participation history and registered events. Use case returns to step 2.  
 
 ---
 

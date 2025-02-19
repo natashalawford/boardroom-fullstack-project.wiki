@@ -119,6 +119,8 @@ The main area that included design decisions for our team was the domain model. 
 <img src="https://github.com/user-attachments/assets/4b530a23-4855-434e-b950-0f46d676980e" alt="Domain Model" width="70%">
 </p>
 
+---
+
 ### **Game-Based**  
 
 ### **1. View All Games - Janelle**  
@@ -326,6 +328,55 @@ The main area that included design decisions for our team was the domain model. 
   - **6a.2.** The system displays an error message prompting the user to correct the input.  
   - **6a.3.** The use case continues at step 4. 
 
+## **Functional Requirements (12 Total)**
+
+---
+
+### **Event Creation & Participation**
+
+**FR1:** The board game management system shall enable users to create events by specifying the event’s details, including the date, time, location, event description, board game, and maximum number of participants.
+**FR2:**  The board game management system shall allow users to register for events if slots are available.
+**FR4:**  The board game management system shall provide a list of all board games available in the application including the title, number of players needed, a picture, and Game Owner(s) for each game.
+
+---
+
+### **Account Management**
+
+**FR5:** The board game management system shall allow users to update personal profiles.
+**FR6:** The board game management system shall allow the users to track their participation history.  
+- **FR6.1:** The board game management system shall display the lending history of a Game Owner.  
+- **FR6.2:** The board game management system shall display the list of events a user has participated in.
+**FR7:** The board game management system shall allow users to toggle their account type between being a Player and Game Owner without creating a new account.
+
+---
+
+### **Game Management and Browsing**
+
+**FR8:** The board game management system shall allow Game Owners to update board games in their collection.
+**FR9:** The board game management system shall provide the user with a page displaying the list of available board games.
+**FR10:** The board game management system shall provide the user with the reviews of each game.
+
+---
+
+### **Borrowing Requests**
+**FR11:** The board game management system shall allow the user to send a borrow request to a game owner for a specific game throughout specified dates.
+**FR12:** The board game management system shall allow the game owner to accept or decline a borrow request.
+
+---
+
+### **Extra Use Cases (ungraded)**
+
+**FR13:** The board game management system shall inform necessary users of an event booking.  
+- **FR13.1:** The board game management system shall inform registrants that they have registered for an event as confirmation.  
+- **FR13.2:** The board game management system shall inform event hosts that a user has signed up for their event.
+
+---
+
+### **Non-Functional Requirements (3 Total)**
+
+**NFR1:** The board game management system shall take less than 2s to perform any action following a request from the user.
+**NFR2:** The board game management system shall enforce ownership limits through validity checks, ensuring a Game Owner owns at most one copy of each game.
+**NFR3:** The board game management system shall enforce that all necessary inputs, including borrowing duration, are specified by the borrower before confirming the game-lending transaction.
 
 ## Domain Model
 <p align="center">
@@ -339,4 +390,4 @@ Our final domain model was designed with clarity and simplicity in mind.
 * Additionally, we used a boolean to indicate whether a Person is a game owner, as this approach keeps the model concise while ensuring that game owners retain all player capabilities. 
 * Finally, we introduced enumeration classes to manage RequestStatus, which determines the state of each loan within BorrowRequest, and GameStatus, which tracks the availability of each SpecificBoardGame.
 
-**Note**: For deliverable 1, we found especially with the class diagram, there was not many opportunities to commit to the GitHub repository, since most of the discussion and editing was done in person and on paper, respectively. Allison, Gracie and Natasha we responsible for the class diagram, and writing surrounding it. The commits don't all reflect who did what, this is why you might find discrepancies in the amount of commits done by each team member for this deliverable. After speaking with the professor about this, moving forward we plan to commit the work we did individually. Each team member contributed to this deliverable and did their part - please see the chart of hours spent working on the README for more information. 
+**Note**: For deliverable 1, we found especially with the class diagram, there were not many opportunities to commit to the GitHub repository, since most of the discussion and editing were done in person and on paper, respectively. Allison, Gracie and Natasha were responsible for the class diagram, and writing surrounding it. The commits don't all reflect who did what, this is why you might find discrepancies in the amount of commits done by each team member for this deliverable. After speaking with the professor about this, moving forward we plan to commit the work we did individually. Each team member contributed to this deliverable and did their part - please see the chart of hours spent working on the README for more information. 

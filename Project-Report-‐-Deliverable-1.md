@@ -109,6 +109,20 @@ The main area that included design decisions for our team was the domain model. 
 - We decided to use the abstraction-occurrence pattern for BoardGames to avoid repeated information for each board game instance owned by a user.
 - At first our team opted for the player-role pattern to differentiate between players and game owners, but we later realized that this caused unnecessary complication in the model. Since a game owner has all functionalities of a player, we really only need to differentiate game owners so adding a simple boolean to a Player class is sufficient for all features of the application.
 
+## Domain Model
+<p align="center">
+<img src="https://github.com/user-attachments/assets/76a0b67e-23e8-4908-b8c9-b4447c790eaf" alt="Domain Model" width="100%">
+</p>
+
+Our final domain model was designed with clarity and simplicity in mind. 
+* The SpecificBoardGame class tracks each physical game set owned by a person for loaning purposes, while the Game class represents the game type (e.g., Monopoly). 
+* A description attribute is included in SpecificBoardGame to allow owners to add important details (e.g., “piece missing,” “special edition”). 
+* We included a Location class instead of using a string inside Event to accommodate multiple events at specific locations and to potentially enable location-based filtering. 
+* Additionally, we used a boolean to indicate whether a Person is a game owner, as this approach keeps the model concise while ensuring that game owners retain all player capabilities. 
+* Finally, we introduced enumeration classes to manage RequestStatus, which determines the state of each loan within BorrowRequest, and GameStatus, which tracks the availability of each SpecificBoardGame.
+
+**Note**: For deliverable 1, we found especially with the class diagram, there were not many opportunities to commit to the GitHub repository, since most of the discussion and editing were done in person and on paper, respectively. Allison, Gracie and Natasha were responsible for the class diagram, and writing surrounding it. The commits don't all reflect who did what, this is why you might find discrepancies in the amount of commits done by each team member for this deliverable. After speaking with the professor about this, moving forward we plan to commit the work we did individually. Each team member contributed to this deliverable and did their part - please see the chart of hours spent working on the README for more information. 
+
 ## Use Cases
 
 ### Use Case Diagrams
@@ -379,17 +393,3 @@ The main area that included design decisions for our team was the domain model. 
 **NFR1:** The board game management system shall take less than 2s to perform any action following a request from the user.
 **NFR2:** The board game management system shall enforce ownership limits through validity checks, ensuring a Game Owner owns at most one copy of each game.
 **NFR3:** The board game management system shall enforce that all necessary inputs, including borrowing duration, are specified by the borrower before confirming the game-lending transaction.
-
-## Domain Model
-<p align="center">
-<img src="https://github.com/user-attachments/assets/76a0b67e-23e8-4908-b8c9-b4447c790eaf" alt="Domain Model" width="100%">
-</p>
-
-Our final domain model was designed with clarity and simplicity in mind. 
-* The SpecificBoardGame class tracks each physical game set owned by a person for loaning purposes, while the Game class represents the game type (e.g., Monopoly). 
-* A description attribute is included in SpecificBoardGame to allow owners to add important details (e.g., “piece missing,” “special edition”). 
-* We included a Location class instead of using a string inside Event to accommodate multiple events at specific locations and to potentially enable location-based filtering. 
-* Additionally, we used a boolean to indicate whether a Person is a game owner, as this approach keeps the model concise while ensuring that game owners retain all player capabilities. 
-* Finally, we introduced enumeration classes to manage RequestStatus, which determines the state of each loan within BorrowRequest, and GameStatus, which tracks the availability of each SpecificBoardGame.
-
-**Note**: For deliverable 1, we found especially with the class diagram, there were not many opportunities to commit to the GitHub repository, since most of the discussion and editing were done in person and on paper, respectively. Allison, Gracie and Natasha were responsible for the class diagram, and writing surrounding it. The commits don't all reflect who did what, this is why you might find discrepancies in the amount of commits done by each team member for this deliverable. After speaking with the professor about this, moving forward we plan to commit the work we did individually. Each team member contributed to this deliverable and did their part - please see the chart of hours spent working on the README for more information. 

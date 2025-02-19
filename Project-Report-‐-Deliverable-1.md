@@ -370,9 +370,7 @@ The main area that included design decisions for our team was the domain model. 
 - **FR13.1:** The board game management system shall inform registrants that they have registered for an event as confirmation.  
 - **FR13.2:** The board game management system shall inform event hosts that a user has signed up for their event.
 
----
-
-### **Non-Functional Requirements (3 Total)**
+## **Non-Functional Requirements (3 Total)**
 
 **NFR1:** The board game management system shall take less than 2s to perform any action following a request from the user.
 **NFR2:** The board game management system shall enforce ownership limits through validity checks, ensuring a Game Owner owns at most one copy of each game.

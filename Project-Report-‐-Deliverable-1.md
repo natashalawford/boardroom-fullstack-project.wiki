@@ -5,6 +5,8 @@
 ---
 
 ### Meeting 1 – Jan 20th, 7 PM – Team Kickoff & Deliverable 0.5 Planning  
+**Attendees:** Natasha, Nathan, Gracie, Allison, Jason, Malak  
+
 **Team Contract:**  
 - Respond to messages within 24 hours and react to messages on Discord.  
 
@@ -22,6 +24,7 @@
 ---
 
 ### Meeting 2 – Jan 21st, 8:45 PM – Deliverable 0.5 Work Distribution  
+**Attendees:** Janelle, Natasha, Nathan, Gracie, Allison, Jason, Malak  
 **Requirements:**  
 - 5 members draft a total of 15 requirements (12 functional, 3 non-functional).  
 
@@ -43,7 +46,7 @@
 ---
 
 ### Meeting 4 – Feb 3rd, 5:30 PM – Project Workflow & Task Assignments  
-**Attendees:** Janelle, Nathan, Gracie, Alison, Jason, Malak  
+**Attendees:** Janelle, Nathan, Gracie, Allison, Jason, Malak  
 
 **Next Meetings:**  
 - Sunday (sync), Friday (review report & README).  
@@ -63,6 +66,7 @@
 ---
 
 ### Meeting 5 – Feb 9th, 9:30 AM – Domain Model Sync  
+**Attendees:** Natasha, Gracie, Allison 
 - Discussed associations, classes, and design decisions.  
 - **Key Question:** Should GameOwner be a separate class (Player Role pattern)?  
 - **Next Steps:**  
@@ -72,7 +76,7 @@
 ---
 
 ### Meeting 6 – Feb 12th, 7 PM – Domain Model Changes  
-**Attendees:** Janelle, Natasha, Nathan, Alison, Jason  
+**Attendees:** Janelle, Natasha, Nathan, Allison, Jason  
 
 - Discussed domain model improvements per client requirements.  
 - Proposed changes reviewed and approved by the team.  
@@ -91,7 +95,7 @@
 ---
 
 ### Meeting 8 – Feb 16th, 9:00 PM – Project Management Finalization  
-**Attendees:** Janelle, Natasha, Nathan, Gracie, Alison, Jason, Malak  
+**Attendees:** Janelle, Natasha, Nathan, Gracie, Allison, Jason, Malak  
 
 **Focus Areas:**  
 - Write final report.  

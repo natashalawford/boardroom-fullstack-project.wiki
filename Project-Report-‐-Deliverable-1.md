@@ -352,44 +352,44 @@ Our final domain model was designed with clarity and simplicity in mind.
 
 ### **Event Creation & Participation**
 
-**FR1:** The board game management system shall enable users to create events by specifying the event’s details, including the date, time, location, event description, board game, and maximum number of participants.
-**FR2:**  The board game management system shall allow users to register for events if slots are available.
-**FR4:**  The board game management system shall provide a list of all board games available in the application including the title, number of players needed, a picture, and Game Owner(s) for each game.
+- **FR1:** The board game management system shall enable users to create events by specifying the event’s details, including the date, time, location, event description, board game, and maximum number of participants.
+- **FR2:**  The board game management system shall allow users to register for events if slots are available.
+- **FR4:**  The board game management system shall provide a list of all board games available in the application including the title, number of players needed, a picture, and Game Owner(s) for each game.
 
 ---
 
 ### **Account Management**
 
-**FR5:** The board game management system shall allow users to update personal profiles.
-**FR6:** The board game management system shall allow the users to track their participation history.  
-- **FR6.1:** The board game management system shall display the lending history of a Game Owner.  
-- **FR6.2:** The board game management system shall display the list of events a user has participated in.
-**FR7:** The board game management system shall allow users to toggle their account type between being a Player and Game Owner without creating a new account.
+- **FR5:** The board game management system shall allow users to update personal profiles.
+- **FR6:** The board game management system shall allow the users to track their participation history.  
+  - **FR6.1:** The board game management system shall display the lending history of a Game Owner.  
+  - **FR6.2:** The board game management system shall display the list of events a user has participated in.
+- **FR7:** The board game management system shall allow users to toggle their account type between being a Player and Game Owner without creating a new account.
 
 ---
 
 ### **Game Management and Browsing**
 
-**FR8:** The board game management system shall allow Game Owners to update board games in their collection.
-**FR9:** The board game management system shall provide the user with a page displaying the list of available board games.
-**FR10:** The board game management system shall provide the user with the reviews of each game.
+- **FR8:** The board game management system shall allow Game Owners to update board games in their collection.
+- **FR9:** The board game management system shall provide the user with a page displaying the list of available board games.
+- **FR10:** The board game management system shall provide the user with the reviews of each game.
 
 ---
 
 ### **Borrowing Requests**
-**FR11:** The board game management system shall allow the user to send a borrow request to a game owner for a specific game throughout specified dates.
-**FR12:** The board game management system shall allow the game owner to accept or decline a borrow request.
+- **FR11:** The board game management system shall allow the user to send a borrow request to a game owner for a specific game throughout specified dates.
+- **FR12:** The board game management system shall allow the game owner to accept or decline a borrow request.
 
 ---
 
 ### **Extra Use Cases (ungraded)**
 
-**FR13:** The board game management system shall inform necessary users of an event booking.  
-- **FR13.1:** The board game management system shall inform registrants that they have registered for an event as confirmation.  
-- **FR13.2:** The board game management system shall inform event hosts that a user has signed up for their event.
+- **FR13:** The board game management system shall inform necessary users of an event booking.  
+  - **FR13.1:** The board game management system shall inform registrants that they have registered for an event as confirmation.  
+  - **FR13.2:** The board game management system shall inform event hosts that a user has signed up for their event.
 
 ## **Non-Functional Requirements (3 Total)**
 
-**NFR1:** The board game management system shall take less than 2s to perform any action following a request from the user.
-**NFR2:** The board game management system shall enforce ownership limits through validity checks, ensuring a Game Owner owns at most one copy of each game.
-**NFR3:** The board game management system shall enforce that all necessary inputs, including borrowing duration, are specified by the borrower before confirming the game-lending transaction.
+- **NFR1:** The board game management system shall take less than 2s to perform any action following a request from the user.
+- **NFR2:** The board game management system shall enforce ownership limits through validity checks, ensuring a Game Owner owns at most one copy of each game.
+- **NFR3:** The board game management system shall enforce that all necessary inputs, including borrowing duration, are specified by the borrower before confirming the game-lending transaction.

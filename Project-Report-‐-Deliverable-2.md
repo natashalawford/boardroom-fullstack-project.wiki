@@ -103,6 +103,7 @@ Each person is responsible for implementing two business methods:
 - Add persistence methods if needed (later, no issue for now)  
 - Team will collaborate on the final project report
 
+---
 
 ### Meeting 2 – March 5th, 9 AM – Initial Update & Troubleshooting of Service Methods & Tests
 **Attendees:** Natasha, Nathan, Gracie, Allison, Jason, Malak  

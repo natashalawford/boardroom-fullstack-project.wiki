@@ -44,16 +44,6 @@ The **BoardRoom** system provides the following key features:
 ### Meeting 1 – Feb 23rd, 10:30 AM – Deliverable 2 Planning  
 **Attendees:** Natasha, Nathan, Gracie, Allison, Jason, Malak  
 
-
-# Project Report - Deliverable 2
-
-## Meeting Minutes
-
----
-
-### Meeting 1 – Feb 23rd, 10:30 AM – Deliverable 2 Planning  
-**Attendees:** Natasha, Nathan, Gracie, Allison, Jason, Malak  
-
 **Today's Tasks:**
 - Figure out the timeline for the deliverable
 - Decide on how to split up the work
@@ -112,3 +102,66 @@ Each person is responsible for implementing two business methods:
 - Merge into the respective "merging" branch (not main)  
 - Add persistence methods if needed (later, no issue for now)  
 - Team will collaborate on the final project report
+
+
+### Meeting 2 – March 5th, 9 AM – Initial Update & Troubleshooting of Service Methods & Tests
+**Attendees:** Natasha, Nathan, Gracie, Allison, Jason, Malak  
+
+**Meeting Notes:**  
+- The meeting was pushed back a by a day to accommodate for everyone.  
+- Most team members pushed their Service methods and tests into the `business-merge` branch.  
+- Troubleshooting was conducted to resolve merge issues.  
+- Reconvene at 8 PM for a follow-up meeting to clean up branches and merge properly.
+
+---
+
+### Meeting 3 – March 5th, 8 PM – Branch Cleanup & Merge  
+**Attendees:** Natasha, Nathan, Gracie, Allison, Jason, Malak  
+
+**Meeting Notes:**  
+- Successfully merged branches; all service methods and tests were finished (with some methods fixed the following day).  
+- Discussed the next deadline for REST implementation and integration tests, scheduled for Thursday, March 14th.
+
+---
+
+### Meeting 4 – March 14th, 6 PM – REST Implementation & Project Extension  
+**Attendees:** Nathan, Allison, Jason, Malak  
+
+**Meeting Notes:**  
+- Received a class wide project extension until March 19th.  
+- Discussion focused on completing API endpoints:  
+  - Team members are requested to finish their endpoints by Saturday afternoon, as endpoint dependencies impact integration tests.  
+  - Goal: Endpoints and integration tests ready for Sunday.
+
+---
+
+### Meeting 5 – March 16th, 8:30 PM – Remaining Methods & Code Review Assignments  
+**Attendees:** Natasha, Nathan, Gracie, Allison, Malak  
+
+**Gracie's Update:**  
+- **Uncomplete Methods as per the Rubric:**  
+  - Delete borrow request  
+  - Find borrow request by ID  
+  - Delete person  
+  - Find registration  
+  - *(Note: Create/read/delete location is not needed as Alison is handling location deletion.)*  
+- **Assignments:**  
+  - **Gracie** will implement:  
+    - Delete borrow request  
+    - Delete person  
+    - Find borrow request by ID  
+  - Remaining methods to be assigned:  
+    - **Natasha:** Find registration  
+    - **Alison:** Delete review  
+
+**Nathan's Update:**  
+- Reiterated the plan discussed during the previous meeting, noting that not everyone was aware due to low attendance.  
+- **Code Review Plan:**  
+  - Four team members will conduct a code review to verify code coverage and that all methods are properly implemented.  
+  - Assigned code reviewers: Jason, Janelle, Malak, and Nathan.  
+  - Code review session scheduled for tomorrow afternoon in Trottier.  
+- **Post-Code Review:**  
+  - On Tuesday and Wednesday, Gracie, Alison, and Natasha will prepare the report and documentation for test coverage.  
+  - They may also help complete any missing methods to balance contributions among team members.
+
+---

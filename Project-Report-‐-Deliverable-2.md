@@ -167,7 +167,7 @@ Each person is responsible for implementing two business methods:
 
 ---
 
-### Meeting 6 - March 76th, 2:00 PM – Code Review Session & Integration Tests Update  
+### Meeting 6 - March 17th, 2:00 PM – Code Review Session & Integration Tests Update  
 **Attendees:** Malak, Janelle, Nathan, Jason, Natasha  
 
 **Notes:**  

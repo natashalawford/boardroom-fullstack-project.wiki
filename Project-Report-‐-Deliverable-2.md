@@ -45,8 +45,70 @@ The **BoardRoom** system provides the following key features:
 **Attendees:** Natasha, Nathan, Gracie, Allison, Jason, Malak  
 
 
-**Tasks Assigned:**  
-- 
- 
+# Project Report - Deliverable 2
+
+## Meeting Minutes
 
 ---
+
+### Meeting 1 – Feb 23rd, 10:30 AM – Deliverable 2 Planning  
+**Attendees:** Natasha, Nathan, Gracie, Allison, Jason, Malak  
+
+**Today's Tasks:**
+- Figure out the timeline for the deliverable
+- Decide on how to split up the work
+
+**Business Methods:**  
+Each person is responsible for implementing two business methods:  
+- One they originally wrote a use case for
+- One additional method  
+
+**Assigned Business Methods:**  
+- Allison: Create an event + Specify Event Details  
+- Natasha: Register for an Event + View Pending Borrow Requests  
+- Gracie: Create Account + Login  
+- Janelle: Consult list of games available + View game reviews  
+- Malak: Update Profile + View lending history of board games  
+- Jason: Update board game collection + Toggle Account Type  
+- Nathan: Send a borrow request + Update status of borrow request  
+
+**Business Methods Deliverables:**  
+- Everyone to write test cases for their business methods  
+- **Due Date:** Sunday, March 2nd  
+- During the next meeting: Merge into main + clean up branches  
+
+**API Endpoints:**  
+- Each person writes API endpoints for their assigned business methods  
+- Everyone writes their own integration tests for their API endpoints  
+- Everyone writes their own documentation for API endpoints  
+- **Due Date:** Sunday, March 9th  
+- During the next meeting: Merge into main + clean up branches  
+
+**TODAY'S ACTION ITEMS:**  
+- Create issues for assigned tasks  
+  - **Business Method - [Use case title]**  
+    - Milestone: Business Method  
+    - Label: enhancement  
+  - **Business Method Test - [Use case title]**  
+    - Milestone: Business Method  
+    - Label: testing  
+  - **RESTful Endpoint - [Use case title]**  
+    - Milestone: RESTful  
+    - Label: enhancement  
+  - **RESTful Endpoint Test - [Use case title]**  
+    - Milestone: RESTful  
+    - Label: testing  
+  - **RESTful Endpoint Documentation - [Use case title]**  
+    - Milestone: Documentation  
+    - Label: documentation  
+  - Add issue to project  
+- Each person creates 10 issues in total  
+
+**Workflow Guidelines:**  
+- 1 branch per issue  
+- 1 merging business branch  
+- 1 merging RESTful branch  
+- Use GitHub Projects for issue tracking  
+- Merge into the respective "merging" branch (not main)  
+- Add persistence methods if needed (later, no issue for now)  
+- Team will collaborate on the final project report

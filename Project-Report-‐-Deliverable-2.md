@@ -241,3 +241,6 @@ Each person is responsible for implementing two business methods:
   - We decided it would be best for each member to do at least two methods
   - They would then be in change of the entire implementation, from service methods, to tests, then API implementation and Integration tests for their respective methods. This way everyone would be aware of/learn how the entire application works throughout
   - Additional work was distributed and taken on as needed
+
+- **Testing Conventions:**  
+  - Employ `@BeforeAll` and `@AfterAll` in integration tests for proper setup and teardown.

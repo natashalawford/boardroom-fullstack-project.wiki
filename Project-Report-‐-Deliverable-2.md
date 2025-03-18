@@ -230,3 +230,14 @@ Each person is responsible for implementing two business methods:
   - *Assigned to:* Natasha and Alison  
 - **Quality Assurance Report:**  
   - *Assigned to:* Gracie
+
+## Design Decisions
+
+- **Branching & Merge Strategy:**  
+  - Use one branch per issue, with dedicated merging branches for business methods and RESTful endpoints.  
+  - Leverage GitHub Projects for efficient issue tracking and team collaboration.
+
+- **Work Distribution:**  
+  - We decided it would be best for each member to do at least two methods
+  - They would then be in change of the entire implementation, from service methods, to tests, then API implementation and Integration tests for their respective methods. This way everyone would be aware of/learn how the entire application works throughout
+  - Additional work was distributed and taken on as needed

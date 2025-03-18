@@ -166,3 +166,67 @@ Each person is responsible for implementing two business methods:
   - They may also help complete any missing methods to balance contributions among team members.
 
 ---
+
+### Meeting 6 - March 76th, 2:00 PM – Code Review Session & Integration Tests Update  
+**Attendees:** Malak, Janelle, Nathan, Jason, Natasha  
+
+**Notes:**  
+- All code reviewers (Malak, Janelle, Nathan, Jason) were present.  
+- Natasha participated while finishing up integration tests and an extra `getRegistration` method.
+
+**Code Reviewing Notes:**
+
+**Service Layer:**  
+- Use autowired repositories.  
+- Do not use `@Valid` in the service layer; apply `@Valid` in the controller instead.  
+- Ensure both service and integration tests assess all error branches.  
+- Verify that saving to the repository occurs as expected.  
+- Ensure `@Transactional` is applied on each method (but not on view methods).
+
+**Service Tests:**  
+- Use `@BeforeEach` for initializing tests and maintain consistency.  
+- Utilize constants for object instantiations.  
+- Store IDs in constants.  
+- Mock everything except the service being tested; inject mocks accordingly.  
+- Avoid comparing an object to itself.  
+- Ensure all methods are properly mocked.  
+- Assert that the response is not null initially.  
+- Test every field in the create methods.
+
+**Controller:**  
+- Use `@RequestMapping` appropriately.  
+- Do not instantiate any model entities directly.  
+- Use `@PathVariable` for primary keys and `@RequestBody` for all other data.  
+- Return responses using DTOs.  
+- Include comprehensive JavaDocs.
+
+**Tests:**  
+- Use `@BeforeAll` and `@AfterAll` for setup and teardown.  
+- Ensure repositories are empty at the end of tests.  
+- Annotate tests with `@Order` where necessary.  
+- For error handling, return the response entity string and check the error message; it should conform to an error DTO.
+
+---
+
+### Meeting 7 – March 17th, 8:30 PM - Documentation & Report Meeting  
+**Attendees:** Natasha, Gracie, Alison  
+
+**Project Report Components:**  
+- **Welcome Page:**  
+  - Introduction to the group and scope of the project  
+  - *Assigned to:* Gracie (1 point)  
+- **Documentation of Team Operation:**  
+  - Minutes of meetings recorded and design decisions documented  
+  - *Assigned to:* Natasha (1 point)  
+- **Individual Roles:**  
+  - Detailed descriptions of individual roles  
+  - *Assigned to:* Alison (1 point)  
+- **Individual Efforts:**  
+  - Summarized in a table  
+  - *Assigned to:* Alison (1 point)
+
+**Quality Assurance:**  
+- **Quality Assurance Plan:**  
+  - *Assigned to:* Natasha and Alison  
+- **Quality Assurance Report:**  
+  - *Assigned to:* Gracie

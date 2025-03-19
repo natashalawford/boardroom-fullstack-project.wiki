@@ -245,7 +245,7 @@ Each person is responsible for implementing two business methods:
 - **Testing Conventions:**  
   - Employ `@BeforeAll` and `@AfterAll` in integration tests for proper setup and teardown.
 
-## Quality Assurance Report
+## Quality Assurance Plan
 
 ### Test Coverage Criteria 
 We aim to reach a total statement coverage of 80%, a branch coverage of 70%. 
@@ -268,10 +268,14 @@ In addition to testing, we used the following QA practices:
 * Every milestone will be reviewed by the team before merging to main 
 * For each milestone, each member must merge their pull request into the corresponding merge branch (e.g. rest-merge, business-merge)
 * A final code review will be conducted by the team to ensure best practice is followed.
+* Use Jacoco as a code coverage tool to measure test coverage
+* Make sure the naming of our endpoints is standardized and follow proper REST conventions
 
 ### Test Case Locations  
 All tests are located in:  
 `project-group-17\Boardroom-backend\src\test\java\ca`  
+
+## Quality Assurance Report
 
 - **Unit Tests** are located in the **Service Test** folder.  
 - **Integration Tests** are located in the **Integration Test** folder.  

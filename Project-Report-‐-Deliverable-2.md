@@ -316,4 +316,4 @@ Although achieving our target coverage was largely uncomplicated, there were sti
 **Solution 4:**  
 - Combined arbitrary inputs with carefully chosen values designed to trigger specific branches.  
 - Maintained a checklist of input scenarios to systematically cover all paths. 
-For instance, for the review service layer, we tested the branches by simulating what would happen when we provided 0 stars and 6 stars for the review, ensuring we triggered an exception for both cases. These two different inputs ensured we reached full coverage for the branches in that service layer. 
+- For instance, for the review service layer, we tested the branches by simulating what would happen when we provided 0 stars and 6 stars for the review, ensuring we triggered an exception for both cases. These two different inputs ensured we reached full coverage for the branches in that service layer. 

@@ -244,3 +244,47 @@ Each person is responsible for implementing two business methods:
 
 - **Testing Conventions:**  
   - Employ `@BeforeAll` and `@AfterAll` in integration tests for proper setup and teardown.
+
+## Quality Assurance Report
+
+### Test Case Locations  
+All tests are located in:  
+`project-group-17\Boardroom-backend\src\test\java\ca`  
+
+- **Unit Tests** are located in the **Service Test** folder.  
+- **Integration Tests** are located in the **Integration Test** folder.  
+//need to add images here
+
+---
+
+## Code Coverage  
+
+### Achieved Coverage  
+Achieving our target coverage was largely uncomplicated. Most branches were easy to access by adjusting input values, and for integration tests, we organized the test sequence in a logical order (**create → read/update → delete**) to ensure coverage of each step without interference.  
+
+Our input values were mostly chosen arbitrarily, but when targeting specific branches, we selected them carefully to follow the appropriate flow.  
+// need to add image here
+
+---
+
+### Challenges in Achieving Target Coverage  
+Although achieving our target coverage was largely uncomplicated, there were still a few considerations we addressed along the way:  
+
+**Challenge 1:** Ensuring all possible branches were covered, especially edge cases.  
+**Solution 1:**  
+- Deliberately created input values (edge boundaries, invalid types) to trigger less obvious control paths.  
+- Cross-checked coverage reports to identify any untested conditions.  
+
+**Challenge 2:** Managing test dependencies during integration tests.  
+**Solution 2:**  
+- Structured the tests in a **sequential order** (create first, then update, finally delete) to ensure logical flows and prevent one test from invalidating another.  
+- Monitored any shared resources to avoid conflicting operations.  
+
+**Challenge 3:** Isolating database dependencies for more reliable testing.  
+**Solution 3:**  
+- Used stubs/mocks, for example in `BorrowServiceTests`, to simulate different scenarios and replace real database calls to simplify testing.  
+
+**Challenge 4:** Selecting the right input combinations to reach targeted coverage.  
+**Solution 4:**  
+- Combined arbitrary inputs with carefully chosen values designed to trigger specific branches.  
+- Maintained a checklist of input scenarios to systematically cover all paths.  

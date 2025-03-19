@@ -15,3 +15,9 @@
 - [Non-Functional Requirements](https://github.com/McGill-ECSE321-Winter2025/project-group-17/wiki/Project-Report-%E2%80%90-Deliverable-1#non-functional-requirements-3-total)
 
 [Deliverable 2 Report](https://github.com/McGill-ECSE321-Winter2025/project-group-17/wiki/Project-Report-%E2%80%90-Deliverable-2)
+
+- [Welcome, Team Introduction and Project Scope]
+- [Meeting Minutes]
+- [Key Design Decisions]
+- [Quality Assurance Plan]
+- [Quality Assurance Report]

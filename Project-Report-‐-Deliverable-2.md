@@ -280,7 +280,8 @@ All tests are located in:
 
 - **Unit Tests** are located in the **Service Test** folder.  
 - **Integration Tests** are located in the **Integration Test** folder.  
-//need to add images here
+![Service Test Folder](https://github.com/user-attachments/assets/c883e10e-d463-4972-8672-b6481e9d856f)
+![Integration Test Folder](https://github.com/user-attachments/assets/0af9328d-f194-4c0e-940d-262ff9921194)
 
 ---
 
@@ -290,7 +291,7 @@ All tests are located in:
 Achieving our target coverage was largely uncomplicated. Most branches were easy to access by adjusting input values, and for integration tests, we organized the test sequence in a logical order (**create → read/update → delete**) to ensure coverage of each step without interference.  
 
 Our input values were mostly chosen arbitrarily, but when targeting specific branches, we selected them carefully to follow the appropriate flow.  
-// need to add image here
+<img width="1153" alt="test-coverage" src="https://github.com/user-attachments/assets/00008ab3-0b41-4bed-b429-1a804a2b537d" />
 
 ---
 

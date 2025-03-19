@@ -271,11 +271,12 @@ In addition to testing, we used the following QA practices:
 * Use Jacoco as a code coverage tool to measure test coverage
 * Make sure the naming of our endpoints is standardized and follow proper REST conventions
 
+---
+## Quality Assurance Report
+
 ### Test Case Locations  
 All tests are located in:  
 `project-group-17\Boardroom-backend\src\test\java\ca`  
-
-## Quality Assurance Report
 
 - **Unit Tests** are located in the **Service Test** folder.  
 - **Integration Tests** are located in the **Integration Test** folder.  

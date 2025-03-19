@@ -42,7 +42,7 @@ The **BoardRoom** system provides the following key features:
 ---
 
 ### Meeting 1 – Feb 23rd, 10:30 AM – Deliverable 2 Planning  
-**Attendees:** Natasha, Nathan, Gracie, Allison, Jason, Malak  
+**Attendees:** Natasha, Nathan, Gracie, Alison, Jason, Malak  
 
 **Today's Tasks:**
 - Figure out the timeline for the deliverable
@@ -54,7 +54,7 @@ Each person is responsible for implementing two business methods:
 - One additional method  
 
 **Assigned Business Methods:**  
-- Allison: Create an event + Specify Event Details  
+- Alison: Create an event + Create a review 
 - Natasha: Register for an Event + View Pending Borrow Requests  
 - Gracie: Create Account + Login  
 - Janelle: Consult list of games available + View game reviews  
@@ -106,7 +106,7 @@ Each person is responsible for implementing two business methods:
 ---
 
 ### Meeting 2 – March 5th, 9 AM – Initial Update & Troubleshooting of Service Methods & Tests
-**Attendees:** Natasha, Nathan, Gracie, Allison, Jason, Malak  
+**Attendees:** Natasha, Nathan, Gracie, Alison, Jason, Malak  
 
 **Meeting Notes:**  
 - The meeting was pushed back a by a day to accommodate for everyone.  
@@ -117,7 +117,7 @@ Each person is responsible for implementing two business methods:
 ---
 
 ### Meeting 3 – March 5th, 8 PM – Branch Cleanup & Merge  
-**Attendees:** Natasha, Nathan, Gracie, Allison, Jason, Malak  
+**Attendees:** Natasha, Nathan, Gracie, Alison, Jason, Malak  
 
 **Meeting Notes:**  
 - Successfully merged branches; all service methods and tests were finished (with some methods fixed the following day).  
@@ -126,7 +126,7 @@ Each person is responsible for implementing two business methods:
 ---
 
 ### Meeting 4 – March 14th, 6 PM – REST Implementation & Project Extension  
-**Attendees:** Nathan, Allison, Jason, Malak  
+**Attendees:** Nathan, Alison, Jason, Malak  
 
 **Meeting Notes:**  
 - Received a class wide project extension until March 19th.  
@@ -137,7 +137,7 @@ Each person is responsible for implementing two business methods:
 ---
 
 ### Meeting 5 – March 16th, 8:30 PM – Remaining Methods & Code Review Assignments  
-**Attendees:** Natasha, Nathan, Gracie, Allison, Malak  
+**Attendees:** Natasha, Nathan, Gracie, Alison, Malak  
 
 **Gracie's Update:**  
 - **Uncomplete Methods as per the Rubric:**  
@@ -246,6 +246,28 @@ Each person is responsible for implementing two business methods:
   - Employ `@BeforeAll` and `@AfterAll` in integration tests for proper setup and teardown.
 
 ## Quality Assurance Report
+
+### Test Coverage Criteria 
+We aim to reach a total statement coverage of 80%, a branch coverage of 70%. 
+
+### Unit Testing Approach Briefly 
+We will design unit tests to ensure that all business logic in the backend services is covered effectively. Our testing approach includes:
+* Use Mockito to mock repositories to ensure isolated testing of our business logic
+* Test failure scenarios where invalid data is passed to verify that proper exceptions are thrown.
+* Categorize inputs into valid, invalid, and edge cases to maximize coverage with minimal tests.
+
+### Integration Testing Approach
+Integration tests will validate how different components of our system interact. Our approach includes:
+* REST API Testing: Using Spring Boot Test and TestRestTemplate to send HTTP requests to our controllers and verify responses.
+* Database Integration Testing: Verifying interactions with the database (ensuring data is stored and retrieved correctly).
+* Error Handling Validation: Testing invalid inputs and edge cases to ensure proper error messages and HTTP status codes are returned.
+* End-to-End Testing: Running tests that simulate actual user interactions with the backend API.
+
+### Other quality assurance practices 
+In addition to testing, we used the following QA practices:
+* Every milestone will be reviewed by the team before merging to main 
+* For each milestone, each member must merge their pull request into the corresponding merge branch (e.g. rest-merge, business-merge)
+* A final code review will be conducted by the team to ensure best practice is followed.
 
 ### Test Case Locations  
 All tests are located in:  

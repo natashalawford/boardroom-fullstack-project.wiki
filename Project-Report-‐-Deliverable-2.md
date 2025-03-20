@@ -244,6 +244,7 @@ Each person is responsible for implementing two business methods:
 
 - **Testing Conventions:**  
   - Employ `@BeforeAll` and `@AfterAll` in integration tests for proper setup and teardown.
+  - More on testing found below
 
 ## Quality Assurance Plan
 

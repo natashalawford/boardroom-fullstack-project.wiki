@@ -295,7 +295,7 @@ All tests are located in:
 Achieving our target coverage was largely uncomplicated. Most branches were easy to access by adjusting input values, and for integration tests, we organized the test sequence in a logical order (**create → read/update → delete**) to ensure coverage of each step without interference.  
 
 Our input values were mostly chosen arbitrarily, but when targeting specific branches, we selected them carefully to follow the appropriate flow.  
-<img width="1153" alt="test-coverage" src="https://github.com/user-attachments/assets/00008ab3-0b41-4bed-b429-1a804a2b537d" />
+<img width="1152" alt="updated-test-coverage" src="https://github.com/user-attachments/assets/c9cfc788-f702-4bda-ad5e-15ef538ff57e" />
 
 ---
 

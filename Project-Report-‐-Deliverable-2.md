@@ -252,7 +252,7 @@ Each person is responsible for implementing two business methods:
 ## Quality Assurance Plan
 
 ### Test Coverage Criteria 
-We aim to reach a total statement coverage of 80%, a branch coverage of 70%. 
+We aim to reach a total statement coverage of 95%, a branch coverage of 85%. 
 
 ### Unit Testing Approach Briefly 
 We will design unit tests to ensure that all business logic in the backend services is covered effectively. Our testing approach includes:

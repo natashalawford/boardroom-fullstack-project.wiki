@@ -242,6 +242,9 @@ Each person is responsible for implementing two business methods:
   - They would then be in change of the entire implementation, from service methods, to tests, then API implementation and Integration tests for their respective methods. This way everyone would be aware of/learn how the entire application works throughout
   - Additional work was distributed and taken on as needed
 
+- **Absence of delete Board Game:**  
+  - We decided as a team to not allow a Board Game (NOT a Specific Board Game) to be deleted. If we could delete a Board Game, This would leave Specific Board Games of this type without a Board Game. Even if there were no Specific Board Games that existed with this Board Game type, we would want to keep Board Game such that if a new Specific Board Game was created of this type, it could simply be assigned to this Board Game
+
 - **Testing Conventions:**  
   - Employ `@BeforeAll` and `@AfterAll` in integration tests for proper setup and teardown.
   - More on testing found below

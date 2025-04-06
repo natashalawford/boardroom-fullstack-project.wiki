@@ -95,6 +95,8 @@
   - Demo testing
   - UI refinement
 
+## Meeting Minutes – April 3rd, 2025 - Final Role Assignments to Finish Deliverable
+
 ---
 
 ### Roles for Sunday
@@ -103,30 +105,34 @@
 - **Jason:** Maintain login functionality
 
 #### Main Page
-- **Gracie:** Prevent users from accessing front page if not logged in
+- **Gracie:**  
+  - Prevent users from accessing the front page if not logged in
 
 #### Game Page
 - **Janelle / Malak:**
-  - Prevent users from borrowing their own games  
+  - Prevent borrowing your own games  
   - Display the name of the board game owner  
-  - Show pending borrow requests to prevent duplicate requests  
-- **Natasha / Alison:** Implement search bar
+  - Show pending borrow requests to prevent duplicates  
+
+- **Natasha / Alison:**
+  - Implement search bar
 
 #### Events Page
 - **Natasha / Alison:**
   - Registering for own events  
-  - Fix dropdown for selecting event
+  - Fix dropdown for selecting an event  
 
-#### User Details Page
+#### User Details
 - **Nathan:**
-  - Display record of registered events  
+  - Show record of registered events  
   - Prevent deletion of games with pending borrow requests  
 
 #### UI Cleanup
-- **Gracie:** Consistency in design  
-- **Natasha / Gracie:** Final demo/testing — review rubric  
+- **Gracie:** Ensure UI consistency  
+- **Natasha / Gracie:** Demo & testing – review rubric  
 
 ---
 
 ### Deliverable
-- **Report Finish Sunday morning**
+- **Final Report due Sunday morning**
+

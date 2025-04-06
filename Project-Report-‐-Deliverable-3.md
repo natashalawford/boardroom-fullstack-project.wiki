@@ -1,3 +1,7 @@
+## Meeting Minutes
+
+---
+
 ## Meeting – March 25th, 2025 – Page Structure & Distribution
 
 ---
@@ -125,4 +129,4 @@
 ---
 
 ### Deliverable
-- **Report due Sunday morning**
+- **Report Finish Sunday morning**

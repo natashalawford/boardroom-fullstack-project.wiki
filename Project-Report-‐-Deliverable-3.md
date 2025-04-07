@@ -173,18 +173,14 @@ The **BoardRoom** system provides the following key features:
 ### Deliverable
 - **Final Report due Sunday morning**
 
----
 ## Design Decisions
+---
 
 ### Account Details Page Layout
 We designed the **Account Details** page with a tabular layout to improve usability and make account management more intuitive. This structure allows users to quickly view and update information such as games owned, borrow requests, and profile details in an organized and easily navigable format.
 
----
-
 ### Front Page as a Welcome Screen
 Instead of directing users immediately to log in, we created a friendly and informative **landing page** that introduces the purpose of the platform. This approach provides context to new users and improves the overall onboarding experience by reducing friction upon first interaction.
-
----
 
 ### Use of React over Vue
 Although Vue was the expected framework, we chose to use **React** for our frontend because:
@@ -196,8 +192,6 @@ Although Vue was the expected framework, we chose to use **React** for our front
 - Better integration with third-party libraries and tools
 - Greater flexibility and scalability for large projects
 - React’s component-based architecture aligns well with modern UI design patterns
-
----
 
 ### Use of shadcn/ui Component Library
 To streamline our frontend development, we used **shadcn**, a modern component library built on top of Tailwind CSS. This decision helped us:

@@ -170,14 +170,11 @@ The **BoardRoom** system provides the following key features:
 - **Gracie:** Ensure UI consistency  
 - **Natasha / Gracie:** Demo & testing – review rubric  
 
----
-
 ### Deliverable
 - **Final Report due Sunday morning**
 
-## Design Decisions
-
 ---
+## Design Decisions
 
 ### Account Details Page Layout
 We designed the **Account Details** page with a tabular layout to improve usability and make account management more intuitive. This structure allows users to quickly view and update information such as games owned, borrow requests, and profile details in an organized and easily navigable format.
@@ -193,7 +190,7 @@ Instead of directing users immediately to log in, we created a friendly and info
 Although Vue was the expected framework, we chose to use **React** for our frontend because:
 - It is more widely adopted, with a larger community and broader ecosystem
 - More comprehensive learning resources and tutorials are available
-- All team members had prior experience with React, allowing us to work more efficiently
+- All team members had some prior experience with React, allowing us to work more efficiently
 
 **Additional advantages of React over Vue:**
 - Better integration with third-party libraries and tools

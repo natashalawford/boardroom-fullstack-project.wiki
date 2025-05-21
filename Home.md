@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Welcome to the project-group-17 wiki!
 
 ## Navigate to a link below to see a project report and its subsections.
@@ -26,3 +27,6 @@
 - [Meeting Minutes](https://github.com/McGill-ECSE321-Winter2025/project-group-17/wiki/Project-Report-%E2%80%90-Deliverable-3#meeting-minutes)
 - [Design Decisions](https://github.com/McGill-ECSE321-Winter2025/project-group-17/wiki/Project-Report-%E2%80%90-Deliverable-3#design-decisions)
 
+=======
+Welcome to the boardroom-fullstack-project wiki!
+>>>>>>> b599d9c84626bb712a82e5c70c19e4ffcc21ce6e

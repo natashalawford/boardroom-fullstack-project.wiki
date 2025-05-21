@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Welcome to the project-group-17 wiki!
 
 ## Navigate to a link below to see a project report and its subsections.
